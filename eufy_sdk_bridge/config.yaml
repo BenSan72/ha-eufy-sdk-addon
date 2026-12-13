@@ -30,9 +30,15 @@ ports:
   # Network panel if 3000 is already used.
   3000/tcp: 3000
   8554/tcp: 8554
+  1984/tcp: 1984
+  8555/tcp: 8555
+  8555/udp: 8555
 ports_description:
   3000/tcp: Bridge WS + HTTP control (point the eufy-sdk integration here)
   8554/tcp: RTSP
+  1984/tcp: go2rtc API and WebRTC signaling
+  8555/tcp: WebRTC TCP
+  8555/udp: WebRTC UDP
 options:
   email: ""
   password: ""
